@@ -1,3 +1,4 @@
+## ubuntu命令
 ```markdown
 mkdir 目录名         => 创建一个目录
 rmdir 空目录名       => 删除一个空目录
