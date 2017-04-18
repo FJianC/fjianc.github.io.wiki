@@ -1,6 +1,7 @@
-## Java
-### 输入输出
-```java
+# **Java** 
+<details>
+<summary>输入输出</summary>
+<pre>
 package xxxx;
 import java.util.Scanner;
 public class yyyy 
@@ -14,4 +15,5 @@ public class yyyy
 		in.close();//关闭Scanner
 	}
 }
-```
+</pre>
+</details>
